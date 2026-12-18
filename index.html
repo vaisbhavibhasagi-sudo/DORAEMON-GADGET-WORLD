@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore a playful Doraemon-inspired world of characters, gadgets and adventures.">
+  <title>Doraemon's Gadget World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Doraemon Gadget World home"><span class="brand-mark">🐱</span><span>Doraemon<span class="brand-accent">World</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#home" class="active">Home</a>
+      <a href="#characters">Characters</a>
+      <a href="#gadgets">Gadgets</a>
+      <a href="#adventures">Adventures</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">✨ YOUR NEXT ADVENTURE STARTS HERE</span>
+        <h1>Welcome to<br><span>Doraemon's</span><br>Gadget World!</h1>
+        <p>Step into a world of imagination, friendship and amazing futuristic gadgets. Your adventure is just one click away!</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gadgets">Explore gadgets <span>→</span></a>
+          <a class="btn btn-light" href="#characters">Meet the gang</a>
+        </div>
+        <div class="hero-note"><span>🔔</span> A little magic can make an ordinary day extraordinary.</div>
+      </div>
+      <div class="hero-art" aria-hidden="true"></div>
+    </section>
+
+    <section class="intro-strip">
+      <div><strong>5</strong><span>Best friends</span></div><div><strong>∞</strong><span>Possibilities</span></div><div><strong>100%</strong><span>Imagination</span></div>
+    </section>
+
+    <section class="section content-section" id="characters">
+      <div class="section-heading"><div><span class="eyebrow">THE FRIENDSHIP SQUAD</span><h2>Meet the characters</h2></div><p>Every great adventure is better with friends by your side.</p></div>
+      <div class="character-grid">
+        <article class="character-card blue-card"><div class="character-visual"><img src="assets/doraemon.webp" alt="Doraemon"></div><h3>Doraemon</h3><p>The friendly robot cat from the future who always has a gadget ready.</p><span class="character-tag">The helper</span></article>
+        <article class="character-card yellow-card"><div class="character-visual"><img src="assets/nobita.webp" alt="Nobita"></div><h3>Nobita</h3><p>A kind-hearted boy whose everyday life turns into extraordinary adventures.</p><span class="character-tag">The dreamer</span></article>
+        <article class="character-card pink-card"><div class="character-visual"><img src="assets/shizuka.webp" alt="Shizuka"></div><h3>Shizuka</h3><p>A thoughtful and caring friend who brings kindness to the group.</p><span class="character-tag">The kind one</span></article>
+        <article class="character-card orange-card"><div class="character-visual"><img src="assets/gian.webp" alt="Gian singing"></div><h3>Gian</h3><p>A bold friend with a big personality and a love for singing.</p><span class="character-tag">The strong one</span></article>
+        <article class="character-card purple-card"><div class="character-visual"><img src="assets/suneo.webp" alt="Suneo"></div><h3>Suneo</h3><p>A stylish friend who loves sharing stories about his latest finds.</p><span class="character-tag">The show-off</span></article>
+      </div>
+    </section>
+
+    <section class="gadget-section" id="gadgets">
+      <div class="section content-section">
+        <div class="section-heading"><div><span class="eyebrow">FROM THE 4D POCKET</span><h2>Futuristic gadgets</h2></div><p>Which gadget would you choose for your next adventure?</p></div>
+        <div class="gadget-grid">
+          <article class="gadget-card"><div class="gadget-icon">🚪</div><div><h3>Anywhere Door</h3><p>Imagine stepping through a door and arriving somewhere new.</p></div></article>
+          <article class="gadget-card"><div class="gadget-icon">🚁</div><div><h3>Take-copter</h3><p>A tiny flying propeller that makes the sky feel within reach.</p></div></article>
+          <article class="gadget-card"><div class="gadget-icon">⏰</div><div><h3>Time Machine</h3><p>A fantastic idea for journeys through different eras.</p></div></article>
+          <article class="gadget-card"><div class="gadget-icon">🔦</div><div><h3>Small Light</h3><p>Make big things tiny in this playful gadget fantasy.</p></div></article>
+          <article class="gadget-card"><div class="gadget-icon">🍞</div><div><h3>Memory Bread</h3><p>A magical snack that helps make learning feel memorable.</p></div></article>
+          <article class="gadget-card"><div class="gadget-icon">🧥</div><div><h3>Dress-up Camera</h3><p>Dream up a new look with a click in this make-believe world.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section content-section adventure" id="adventures">
+      <div class="adventure-panel"><div class="adventure-emoji">🌈🚀</div><div><span class="eyebrow">READY, SET, EXPLORE!</span><h2>Every day can be an adventure.</h2><p>Pick a gadget, gather your friends and let your imagination lead the way.</p><a class="btn btn-primary" href="#home">Back to top ↑</a></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">🐱</span><span>Doraemon<span class="brand-accent">World</span></span></a><p>A fan-made learning project created to practise responsive web design.</p><span>Made with 💙 and imagination</span></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
